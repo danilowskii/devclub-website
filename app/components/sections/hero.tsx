@@ -47,7 +47,7 @@ export const Hero = () => {
         className="bg-clip-text bg-linear-to-r from-gray-100 to-gray-200 text-transparent text-text-heading1 text-color-foreground/80 max-w-2xl mb-12 uppercase tracking-tight relative z-10"
         variants={itemVariants}
       >
-        Aprenda programação, construa habilidades do futuro e abra portas para novas oportunidades em uma das áreas que mais transforma o mundo.
+        Aprenda programação, inteligência artificial, construa habilidades do futuro e conquiste novas oportunidades na área que mais cresce o mundo.
       </motion.h2>
       <motion.div 
         className="flex gap-4 relative z-10 mb-12"
