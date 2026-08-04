@@ -22,7 +22,7 @@ export const Button: React.FC<ButtonProps> = ({
   const variants: Record<ButtonVariant, string> = {
     primary: 'bg-color-accent text-white hover:bg-opacity-90 active:scale-95',
     secondary: 'bg-color-surface text-color-foreground border border-color-border hover:bg-color-surface-elevated active:scale-95',
-    ghost: 'bg-transparent cursor-pointer text-color-foreground border border-black hover:border hover:border-white/70 transition-all duration-300 ease-in-out active:scale-95',
+    ghost: 'bg-transparent cursor-pointer text-color-foreground border border-black hover:border hover:border-white/30 transition-all duration-300 ease-in-out active:scale-95',
     cta: 'group cursor-pointer bg-linear-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 duration-300 ease-in-out transition-colors text-white font-bold uppercase active:scale-95'
   };
 
